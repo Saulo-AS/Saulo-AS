@@ -1,4 +1,4 @@
-<h1 align="center">Olá, mundo! 👋</h1>
+[<h1 align="center">Olá, mundo! 👋</h1>
 
 <p align="center">
   Estudante de Informática no IFCE
@@ -41,3 +41,4 @@ Pequenos projetos, exercícios e experimentos — evoluindo um passo de cada vez
   <br />
   Este é o meu começo. 🚀
 </p>
+](https://img.shields.io/badge/Java-Estudando-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
